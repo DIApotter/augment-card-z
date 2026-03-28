@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "augmentcardz",
+	"version": "${version}",
+	"name": "Augment Card Z",
+	"description": "Add Augment Cards in your game.",
+	"authors": [
+		"DIApotter"
+	],
+	"contact": {
+		"sources": "https://github.com/"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/augmentcardz/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.mathost.augmentcard.AugmentCardZ"
+		],
+		"client": [
+			"net.mathost.augmentcard.AugmentCardZClient"
+		]
+	},
+	"mixins": [
+		"augmentcardz.mixins.json",
+		{
+			"config": "augmentcardz.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.5",
+		"minecraft": "~26.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
